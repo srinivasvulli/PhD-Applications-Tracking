@@ -1,0 +1,17 @@
+# virtual environment — NEVER commit (this was the 160 MB in the old zip)
+.venv/
+venv/
+env/
+
+# python
+__pycache__/
+*.py[cod]
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# streamlit secrets
+.streamlit/secrets.toml
